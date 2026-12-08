@@ -1,0 +1,75 @@
+---
+title: "말랑이 소개팅"
+publishedAt: "2026-12-08"
+summary: "1분 성격 테스트로 여는 캠퍼스 소개팅, 매칭 34쌍"
+images:
+  - "/images/w/mallang-1.jpg"
+link: "https://caumallang.app/"
+---
+
+<Row gap="8" wrap marginBottom="8">
+  <Tag size="l" scheme="neutral" label="2026.11 – 12" />
+  <Tag size="l" scheme="brand" label="기획 · AI 코딩 에이전트로 구현과 운영" />
+  <Tag size="l" scheme="neutral" label="GSA 2기 Phase 2" />
+</Row>
+
+<Grid fillWidth columns="2" gap="12" marginTop="24" marginBottom="8">
+  <Card fillWidth direction="column" padding="20" radius="l" gap="4" border="neutral-alpha-weak" background="surface">
+    <Text variant="display-strong-xs" onBackground="brand-strong">27명</Text>
+    <Text variant="body-default-s" onBackground="neutral-weak">학교 메일 인증 (11/30 기준)</Text>
+  </Card>
+  <Card fillWidth direction="column" padding="20" radius="l" gap="4" border="neutral-alpha-weak" background="surface">
+    <Text variant="display-strong-xs" onBackground="brand-strong">183회</Text>
+    <Text variant="body-default-s" onBackground="neutral-weak">성격 테스트 완료</Text>
+  </Card>
+  <Card fillWidth direction="column" padding="20" radius="l" gap="4" border="neutral-alpha-weak" background="surface">
+    <Text variant="display-strong-xs" onBackground="brand-strong">34쌍</Text>
+    <Text variant="body-default-s" onBackground="neutral-weak">매칭, 그중 대화 시작 25쌍, 상호 수락 6쌍</Text>
+  </Card>
+  <Card fillWidth direction="column" padding="20" radius="l" gap="4" border="neutral-alpha-weak" background="surface">
+    <Text variant="display-strong-xs" onBackground="brand-strong">297건</Text>
+    <Text variant="body-default-s" onBackground="neutral-weak">오간 편지와 메시지</Text>
+  </Card>
+</Grid>
+
+## 맥락
+
+GSA Phase 2에서 Gemini를 가볍게 써 보는 학생층을 위한 참여형 서비스가 필요했습니다. 중앙대생만 안심하고 쓸 수 있는 크리스마스 소개팅을 열기로 하고, 1분 성격 테스트로 입구를 낮췄습니다.
+
+## 한 일
+
+- 성격 테스트, 매일 밤 9시 3명 소개, 매칭 뒤 대화까지 이어지는 흐름을 기획했습니다.
+- AI 코딩 에이전트로 구현해 Cloudflare Workers와 D1에 배포하고 운영했습니다.
+- Gemini가 한 줄 소개를 추천하고, 매칭 뒤 첫 대화 질문을 만들어 주는 기능을 넣었습니다.
+- 학교 메일 인증으로 중앙대생만 가입하게 했습니다.
+
+## 판단
+
+공개 직전 학교 메일 인증 발송이 막혔습니다. 인증을 빼면 일정은 지킬 수 있었지만 안심하고 쓰는 소개팅이라는 약속이 깨집니다. <mark>인증 원칙은 그대로 두고 발송 경로만 바꿔</mark> 약속한 시각에 열었고, 이후 우회 발송 경로와 묶음 알림을 더했습니다.
+
+## 결과
+
+- 11/30 기준 학교 메일 인증 27명, 성격 테스트 시작 281회와 완료 183회
+- 매칭 34쌍 중 대화 시작 25쌍, 상호 수락 6쌍, 편지와 메시지 297건
+- 알림 메일 409통 발송
+- 온라인 잔디광장과 함께 Google Student Ambassador Phase 2 활동으로 진행
+
+## 남은 것
+
+테스트는 많이 시작됐지만 인증까지 온 사람은 그보다 훨씬 적었습니다. 재미로 해 보는 단계와 가입 단계 사이를 어떻게 잇는지가 다음 숙제입니다.
+
+## 쓴 도구
+
+<Row gap="8" wrap>
+  <Tag size="m" scheme="neutral" label="Cloudflare Workers" />
+  <Tag size="m" scheme="neutral" label="D1" />
+  <Tag size="m" scheme="neutral" label="Durable Objects" />
+  <Tag size="m" scheme="neutral" label="Cron Triggers" />
+  <Tag size="m" scheme="neutral" label="Gemini API" />
+  <Tag size="m" scheme="neutral" label="AI 코딩 에이전트" />
+</Row>
+
+## 직접 보기
+
+- [caumallang.app](https://caumallang.app/)
+- 화면 이미지는 모두 예시 데이터입니다.

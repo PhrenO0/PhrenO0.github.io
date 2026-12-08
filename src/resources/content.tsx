@@ -5,7 +5,7 @@ const person: Person = {
   firstName: "준상",
   lastName: "오",
   name: "오준상",
-  role: "서비스 기획 · 콘텐츠 마케팅",
+  role: "AI 서비스 기획 · 프로덕트",
   avatar: "/images/avatar.svg",
   email: "phren0219@gmail.com",
   location: "Asia/Seoul",
@@ -45,7 +45,7 @@ const home: Home = {
   image: "/images/og/home.jpg",
   label: "홈",
   title: "오준상 — 포트폴리오",
-  description: "만든 것이 실제로 쓰이는지 확인하는 기획자 오준상의 포트폴리오",
+  description: "AI로 먼저 만들어 내보내고, 실제 사용 기록으로 다음 판단을 정하는 기획자 오준상의 포트폴리오",
   headline: <>오준상</>,
   featured: {
     display: false,
@@ -60,14 +60,14 @@ const home: Home = {
     ),
     href: "/work/gsa",
   },
-  subline: <>서비스 기획 · 콘텐츠 마케팅 · AI 프로토타이핑</>,
+  subline: <>AI로 먼저 만들어 내보내고, 실제 사용 기록으로 다음 판단을 정합니다</>,
 };
 
 const about: About = {
   path: "/about",
   label: "소개",
   title: "소개 – 오준상",
-  description: "서비스 기획과 콘텐츠 마케팅, AI 프로토타이핑을 하는 오준상",
+  description: "AI 서비스를 기획하고 AI 코딩 에이전트로 만들어 운영하는 오준상",
   tableOfContent: {
     display: true,
     subItems: false,
@@ -88,7 +88,7 @@ const about: About = {
         <br /><br />
         미디어커뮤니케이션과 도시계획·부동산학을 함께 공부하며 온라인의 메시지와 오프라인의 공간을 나란히 읽는 연습을 해 왔습니다. 지금은 서비스를 기획하고 사람들에게 닿게 하는 캠페인까지 맡고 있습니다.
         <br /><br />
-        Microsoft AI School에서 세 번의 팀 프로젝트를 거치며 웹 프로토타입과 제작 도구를 직접 만들 수 있게 됐습니다. 기능을 늘리기 전에 사용자가 어느 화면에서 왜 멈추는지부터 보고, 데이터 기준과 입출력 구조를 먼저 맞추려 합니다.
+        Microsoft AI School에서 세 번의 팀 프로젝트를 거쳤고, 지금은 AI 코딩 에이전트로 서비스를 만들어 실제 학생들에게 내보내고 있습니다. 온라인 잔디광장과 말랑이 소개팅이 그렇게 나온 결과물입니다. 기능을 늘리기 전에 사용자가 어느 화면에서 왜 멈추는지부터 보고, 데이터 기준과 입출력 구조를 먼저 맞추려 합니다.
         <br /><br />
         결과가 기대보다 작거나 수상하지 못한 작업도 무엇이 부족했는지 숫자로 남겨 다음 기획의 기준으로 씁니다.
       </>
@@ -100,12 +100,31 @@ const about: About = {
     experiences: [
       {
         company: "Google Student Ambassador 2기 · 중앙대 서울캠퍼스",
-        timeframe: "2026.08 – 현재",
+        timeframe: "2026.08 – 2026.12 (수료)",
         role: "3인 팀 팀장",
         achievements: [
-          <>Phase 1 전국 평가 'The Twin Maker (Top Performance Team)' 2위</>,
-          <>캠퍼스 일상 소재로 방향을 바꿔 인스타그램 24건 합산 조회 482,621회, 오프라인 캠페인과 예산 145만 원 정산</>,
-          <>Phase 2: 학생 AI 활용 수준별 3개 타깃으로 재설계 — 게임 공모전, 사인업 인증 이벤트, 수능 응원 릴스</>,
+          <>Google 팀 상 3개: 2nd Top Performance Team(Phase 1 전국 2위), Special Recognition Team, Best Vibe Coding Team</>,
+          <>Phase 1: 캠퍼스 일상 소재로 방향을 바꿔 인스타그램 24건 합산 조회 482,621회, 오프라인 캠페인과 예산 145만 원 정산</>,
+          <>Phase 2: 학생 AI 활용 수준별 3개 타깃으로 재설계해 교내 게임 공모전(12팀 접수), 온라인 잔디광장, 말랑이 소개팅 운영, 팀 콘텐츠 총 조회 284.3만 회</>,
+        ],
+        images: [],
+      },
+      {
+        company: "온라인 잔디광장 · 말랑이 소개팅",
+        timeframe: "2026.10 – 2026.12",
+        role: "개인 기획 · AI 코딩 에이전트로 구현과 운영",
+        achievements: [
+          <>온라인 잔디광장: 중앙대 캠퍼스 3D 멀티플레이 웹, 공개 이후 순방문자 1,781명(11/27), 총 입장 3,959회(11/30)</>,
+          <>말랑이 소개팅: 학교 메일 인증 27명, 성격 테스트 완료 183회, 매칭 34쌍 중 대화 시작 25쌍(11/30)</>,
+        ],
+        images: [],
+      },
+      {
+        company: "카카오 AI TOP 100 [2026] 온라인 예선",
+        timeframe: "2026.10.31",
+        role: "개인전 · 5시간",
+        achievements: [
+          <>카카오톡 CS 에이전트 제작: 관계자 페르소나 AI 챗봇 10개에게 물어 문서에 없던 배송, 환불 기준을 응대 규칙으로 옮김</>,
         ],
         images: [],
       },
@@ -125,7 +144,7 @@ const about: About = {
         timeframe: "2025.12 – 2026.06",
         role: "수료 · AdGuard 팀장 · 회랑 3D/UI 담당",
         achievements: [
-          <>AdGuard: 광고 심의부터 대체 문구 추천까지 5단계, 내부 통합 테스트 10건 중 9건 정확</>,
+          <>AdGuard: 광고 심의부터 대체 문구 추천까지 5단계, 법령 근거 1,069개로 정리</>,
           <>회랑: 3D 공간 기억법 학습 서비스, 프론트·3D 저장소 커밋 팀 내 최다</>,
         ],
         images: [],
@@ -133,15 +152,18 @@ const about: About = {
       {
         company: "리피스(Re:Piece) 예비창업 팀",
         timeframe: "2026.09 – 현재",
-        role: "사업계획서 · 웹 목업",
-        achievements: [<>모두의창업 2기 1라운드 진출 팀에서 PSST 사업계획서와 웹 목업 담당</>],
+        role: "코파운더 · 프로덕트 리드",
+        achievements: [
+          <>모두의창업 2기 팀에서 PSST 사업계획서와 판매, 대여, 옥션 웹 시안(10차) 담당</>,
+          <>검수한 지식 안에서만 답하는 상담 챗봇 내부 시안, 확신이 낮은 질문은 담당자에게 넘기는 기준 설계 중</>,
+        ],
         images: [],
       },
       {
         company: "시야체크 AI",
         timeframe: "2026.09 – 10",
-        role: "팀장",
-        achievements: [<>공연장 도면을 3D로 바꿔 두 좌석 시야를 비교하는 MVP, AI 활용 아이디어 공모전 출품(미수상)</>],
+        role: "팀 고민중독 팀장 · 기획과 구현",
+        achievements: [<>공연장 도면을 3D로 바꿔 두 좌석 시야를 비교하는 MVP, 과학기술정보통신부 주최 2026 AI 활용 아이디어 공모전 출품(미수상)</>],
         images: [],
       },
       {
@@ -190,6 +212,7 @@ const about: About = {
         name: "수상",
         description: (
           <>
+            Google Student Ambassador Best Vibe Coding Team(2026.12) · Special Recognition Team(2026.10) · 2nd Top Performance Team(2026.10)<br />
             A.INUS AI 광고 공모전 영상 부문 본상(2025.11, 팀장) · 2025 구리시 숏폼 영상 공모전 우수상(2025.09)
           </>
         ),
@@ -225,6 +248,22 @@ const about: About = {
           { name: "Figma", icon: "figma" },
           { name: "Next.js", icon: "nextjs" },
         ],
+        images: [],
+      },
+      {
+        title: "쓸 수 있는 스택",
+        description: (
+          <>
+            개인 프로젝트: Cloudflare Workers, D1, Durable Objects, Gemini API, Three.js, Vite, Tesseract.js(OCR), Next.js, GitHub Pages
+            <br />
+            팀 프로젝트: Azure OpenAI, Azure AI Search, RAG, GraphRAG, FastAPI
+            <br />
+            데이터: R 회귀분석, pandas, YouTube Data API, 서울시 상권분석서비스
+            <br />
+            AI 작업 도구: Claude Code, Codex, Gemini(Antigravity, AI Studio), NotebookLM
+          </>
+        ),
+        tags: [],
         images: [],
       },
       {

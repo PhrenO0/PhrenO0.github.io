@@ -1,0 +1,61 @@
+---
+title: "카카오 AI TOP 100 CS 에이전트"
+publishedAt: "2026-12-08"
+summary: "5시간 안에 만든 카카오톡 CS 에이전트"
+images:
+  - "/images/w/kakao-1.jpg"
+---
+
+<Row gap="8" wrap marginBottom="8">
+  <Tag size="l" scheme="neutral" label="2026.10.31 · 5시간" />
+  <Tag size="l" scheme="brand" label="개인전" />
+  <Tag size="l" scheme="neutral" label="AI 에이전트 설계" />
+</Row>
+
+<Grid fillWidth columns="2" gap="12" marginTop="24" marginBottom="8">
+  <Card fillWidth direction="column" padding="20" radius="l" gap="4" border="neutral-alpha-weak" background="surface">
+    <Text variant="display-strong-xs" onBackground="brand-strong">10개</Text>
+    <Text variant="body-default-s" onBackground="neutral-weak">질문한 관계자 페르소나 AI 챗봇</Text>
+  </Card>
+  <Card fillWidth direction="column" padding="20" radius="l" gap="4" border="neutral-alpha-weak" background="surface">
+    <Text variant="display-strong-xs" onBackground="brand-strong">4단계</Text>
+    <Text variant="body-default-s" onBackground="neutral-weak">조회, 정책 판단, 고객 의사 확인, 접수와 이관</Text>
+  </Card>
+</Grid>
+
+## 맥락
+
+카카오 임팩트재단이 주최한 AI TOP 100 [2026] 온라인 예선 과제입니다. 가상 제주 마을 「교동마을 산지직송」 조합몰의 고객 문의를 처리하는 카카오톡 CS 에이전트를 5시간 안에 만들어야 했습니다. 배송과 환불 기준은 문서에 없고, 대회가 준 관계자 페르소나 AI 챗봇 10개에 흩어져 있었습니다. 처음 공개된 것은 운영자 채널 하나였습니다.
+
+## 한 일
+
+- 대화 속 단서로 나머지 9개 관계자 채널을 찾아 연결했습니다.
+- 문서 이름으로 물으면 답이 나오지 않아, 구체적인 고객 상황으로 물어 원문 규정을 끌어냈습니다.
+- 받은 규정은 빠짐없이 모은 원본과 답할 때 쓰는 핵심 규정으로 나눠 정리했습니다.
+- 조작하려는 요청은 모델에 보내기 전에 거르고, 사람이 맡아야 할 문의는 담당자에게 넘기게 했습니다. 주문 조회와 접수 같은 액션 API 약 40종을 연결했습니다.
+- 역할 분담: 질문 설계와 발송, 모델 선택, 기능 동결, 제출은 제가 맡았고, 응답 엔진과 시뮬레이터는 AI 코딩 에이전트, 문서 파싱은 Gemini, 교차 채점은 Codex에 맡겼습니다.
+
+## 판단
+
+접수 API는 정책을 검사하지 않고 그대로 기록하는 구조였습니다. 그래서 <mark>조회, 정책 판단, 고객 의사 확인, 접수와 이관의 4단계 순서를 에이전트 쪽에서 강제</mark>했습니다. 대상 주문이 확정되기 전 접수, 집하 뒤 배송지 변경, 등록되지 않은 쿠폰 발급, 본인이 아닌 주문 정보 노출을 막았습니다.
+
+## 찾아낸 예외
+
+냉동 옥돔 주문은 조회상 "정상 배송완료"였습니다. 다른 관계자 기록을 맞춰 보니 대행 운송 중 -8.6℃까지 올랐다가 다시 얼린 상품이었습니다. 에이전트가 정상이라고 답하지 않고 재배송이나 환불을 제시한 뒤 물류 담당으로 넘기게 했습니다.
+
+## 배운 것
+
+- 질문 예산을 오전에 몰아 써서, 오후에 찾은 모순을 다시 확인할 질문이 모자랐습니다.
+- 사람이 10개 대화방을 오가며 질문과 답을 옮기는 중계기가 된 것이 가장 큰 병목이었습니다.
+- 연습 시뮬레이터가 실제 메시지 형태를 재현하지 못했습니다. 다음에는 평가 트래픽의 모양부터 재현합니다.
+- 무거운 추론 모델보다 가벼운 Flash 계열이 정해진 절차를 더 잘 지키고 빨랐습니다.
+
+## 쓴 도구
+
+<Row gap="8" wrap>
+  <Tag size="m" scheme="neutral" label="카카오톡 채널 봇" />
+  <Tag size="m" scheme="neutral" label="Gemini Flash" />
+  <Tag size="m" scheme="neutral" label="Antigravity (Gemini)" />
+  <Tag size="m" scheme="neutral" label="Codex" />
+  <Tag size="m" scheme="neutral" label="AI 코딩 에이전트" />
+</Row>
